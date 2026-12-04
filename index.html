@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cricket Pro | Sports Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">CP</span><span>CRICKET <b>PRO</b><small>SPORTS HUB</small></span></a>
+  <div class="top-actions"><span class="demo-pill">DEMO VERSION</span><select id="roleSelect" aria-label="Preview role"><option>Admin</option><option>Master</option><option>User</option></select></div>
+</header>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="profile"><div class="avatar">A</div><div><b id="roleName">Admin</b><small>Preview account</small></div></div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="overview">▦ <span>Overview</span></button>
+      <button class="nav-item" data-page="scores">◉ <span>Live Scores</span></button>
+      <button class="nav-item" data-page="sports">⚽ <span>Sports Centre</span></button>
+      <button class="nav-item" data-page="users">♙ <span>User Management</span></button>
+      <button class="nav-item" data-page="wallet">◈ <span>Demo Wallet</span></button>
+      <button class="nav-item" data-page="leaderboard">♛ <span>Leaderboard</span></button>
+      <button class="nav-item" data-page="payments">▤ <span>Payment Records</span></button>
+      <button class="nav-item admin-only" data-page="settings">⚙ <span>Admin Settings</span></button>
+      <button class="nav-item" data-page="help">? <span>Help & Support</span></button>
+    </nav>
+    <div class="sidebar-note">Your sports companion<br><b>Play smart. Stay safe.</b></div>
+  </aside>
+  <main class="content">
+    <section class="page active" id="overview">
+      <div class="welcome"><div><p class="eyebrow">FRIDAY · SPORTS UPDATE</p><h1>Welcome to Cricket Pro</h1><p class="sub">Your all-in-one sports dashboard.</p></div><div class="welcome-ball">🏏</div></div>
+      <div class="notice">ⓘ <b>Demo notice:</b> Scores and activity shown here are sample data. No real-money betting, deposits, withdrawals or wagering are available.</div>
+      <div class="stats">
+        <article class="stat-card"><span class="stat-icon green">◉</span><small>Matches tracked</small><strong>08</strong><em>Across sports</em></article>
+        <article class="stat-card"><span class="stat-icon blue">♙</span><small>Demo users</small><strong id="userCount">03</strong><em>Sample accounts</em></article>
+        <article class="stat-card"><span class="stat-icon amber">◈</span><small>Your demo coins</small><strong id="coinTotal">1,250</strong><em>No cash value</em></article>
+        <article class="stat-card"><span class="stat-icon purple">♛</span><small>Quiz rank</small><strong>#04</strong><em>This week</em></article>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">QUICK VIEW</p><h2>Featured matches</h2></div><button class="text-button" data-goto="scores">View all →</button></div>
+      <div class="match-grid">
+        <article class="match-card"><div class="match-top"><span class="live-dot">● LIVE DEMO</span><span>Cricket · T20</span></div><div class="teams"><div><span class="flag">🇮🇳</span><b>India</b><small>IND</small></div><strong>168/4 <small>(18.2 ov)</small></strong></div><div class="teams"><div><span class="flag">🇦🇺</span><b>Australia</b><small>AUS</small></div><strong>Yet to bat</strong></div><div class="match-foot">Sample score · Not live data</div></article>
+        <article class="match-card"><div class="match-top"><span class="upcoming">UPCOMING</span><span>Football · League</span></div><div class="teams"><div><span class="flag">🔴</span><b>North City</b><small>NCT</small></div><strong>—</strong></div><div class="teams"><div><span class="flag">🔵</span><b>United FC</b><small>UFC</small></div><strong>—</strong></div><div class="match-foot">Sample fixture · 7:30 PM</div></article>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">GET INVOLVED</p><h2>Today's activities</h2></div></div>
+      <div class="activity-grid"><button class="activity" data-goto="leaderboard"><span>🧠</span><b>Sports Quiz</b><small>Test your knowledge</small></button><button class="activity" data-goto="scores"><span>📺</span><b>Follow matches</b><small>Check sample scorecards</small></button><button class="activity" data-goto="sports"><span>📊</span><b>Player stats</b><small>Explore sports insights</small></button></div>
+    </section>
+
+    <section class="page" id="scores"><div class="page-head"><p class="eyebrow">MATCH CENTRE</p><h1>Live Scores</h1><p class="sub">Sample scorecards for preview only.</p></div>
+      <div class="notice">These are illustrative sample scores, not a live data feed. A licensed score provider/API must be connected before publishing real-time scores.</div>
+      <div class="match-grid">
+        <article class="match-card"><div class="match-top"><span class="live-dot">● SAMPLE</span><span>International T20</span></div><h3>India vs Australia</h3><div class="score-big">168/4 <small>18.2 overs</small></div><p class="muted">India batting · Sample data</p><div class="score-detail"><span>Run rate <b>9.16</b></span><span>Target <b>—</b></span></div></article>
+        <article class="match-card"><div class="match-top"><span class="upcoming">UPCOMING</span><span>Football</span></div><h3>North City vs United FC</h3><div class="score-big">— : —</div><p class="muted">Fixture preview · Sample data</p><div class="score-detail"><span>Competition <b>League</b></span><span>Status <b>Scheduled</b></span></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="sports"><div class="page-head"><p class="eyebrow">EXPLORE</p><h1>Sports Centre</h1><p class="sub">News, schedules and stats can be connected here.</p></div>
+      <div class="sports-grid"><article class="sport-tile"><span>🏏</span><h2>Cricket</h2><p>Fixtures, scorecards, teams and player statistics.</p><small>Sample content</small></article><article class="sport-tile"><span>⚽</span><h2>Football</h2><p>Match schedules, results, tables and player stats.</p><small>Sample content</small></article><article class="sport-tile"><span>🏸</span><h2>Other Sports</h2><p>Expand the hub with more sports and competitions.</p><small>Coming soon</small></article></div>
+    </section>
+
+    <section class="page" id="users"><div class="page-head"><p class="eyebrow">CONTROL CENTRE</p><h1>User Management</h1><p class="sub">Sample accounts for interface preview.</p></div>
+      <div class="toolbar"><input id="newUser" placeholder="Enter demo user name"><button class="primary-btn" id="addUser">+ Add demo user</button></div>
+      <div class="table-wrap"><table><thead><tr><th>Name</th><th>Role</th><th>Status</th><th>Action</th></tr></thead><tbody id="userRows"><tr><td>Demo Admin</td><td>Admin</td><td><span class="status active-status">Active</span></td><td>Owner</td></tr><tr><td>Demo Master</td><td>Master</td><td><span class="status active-status">Active</span></td><td>Preview</td></tr><tr><td>Demo User</td><td>User</td><td><span class="status active-status">Active</span></td><td>Preview</td></tr></tbody></table></div>
+      <p class="muted footnote">This browser-only demo does not create secure accounts. Real user management requires server-side authentication, database permissions and audit logs.</p>
+    </section>
+
+    <section class="page" id="wallet"><div class="page-head"><p class="eyebrow">VIRTUAL POINTS</p><h1>Demo Wallet</h1><p class="sub">Virtual coins for testing the interface only.</p></div>
+      <div class="wallet-panel"><div><small>AVAILABLE DEMO COINS</small><strong id="walletCoins">1,250</strong><p>No cash value · Cannot be deposited, withdrawn, transferred or redeemed.</p></div><span>◈</span></div>
+      <div class="toolbar"><button class="primary-btn" id="addCoins">+ Add 100 test coins</button><button class="secondary-btn" id="resetCoins">Reset demo balance</button></div>
+      <div class="notice">Real-money wallet and wagering features are intentionally not included.</div>
+    </section>
+
+    <section class="page" id="leaderboard"><div class="page-head"><p class="eyebrow">SAFE ENGAGEMENT</p><h1>Leaderboard</h1><p class="sub">Weekly sports quiz and match-viewing participation.</p></div>
+      <div class="table-wrap"><table><thead><tr><th>Rank</th><th>Player</th><th>Activity points</th><th>Badge</th></tr></thead><tbody><tr><td>#1</td><td>Boundary Expert</td><td>980</td><td>🏆 Champion</td></tr><tr><td>#2</td><td>Sports Fan</td><td>850</td><td>🥈 Star</td></tr><tr><td>#3</td><td>Quiz Master</td><td>790</td><td>🥉 Pro</td></tr><tr><td>#4</td><td>You</td><td>720</td><td>⭐ Rising Star</td></tr></tbody></table></div>
+      <div class="quiz-box"><div><p class="eyebrow">QUICK QUIZ</p><h2>How many players are on the field for one cricket team?</h2></div><div class="quiz-options"><button data-answer="wrong">10</button><button data-answer="correct">11</button><button data-answer="wrong">12</button></div><p id="quizResult" class="muted">Choose an answer to test yourself.</p></div>
+    </section>
+
+    <section class="page" id="payments"><div class="page-head"><p class="eyebrow">LAWFUL SERVICES ONLY</p><h1>Payment Records</h1><p class="sub">Placeholder for future lawful goods or services.</p></div>
+      <div class="notice">No payment gateway is connected. Do not enter bank, card, UPI PIN, password or OTP details on this demo page.</div>
+      <div class="table-wrap"><table><thead><tr><th>Reference</th><th>Purpose</th><th>Amount</th><th>Status</th></tr></thead><tbody><tr><td>DEMO-001</td><td>Sample service record</td><td>₹0.00</td><td><span class="status">Placeholder</span></td></tr></tbody></table></div>
+      <p class="muted footnote">Any future payment integration must be limited to lawful goods/services and use a compliant payment provider with verified business settlement details. No wagering funds.</p>
+    </section>
+
+    <section class="page" id="settings"><div class="page-head"><p class="eyebrow">ADMIN CONTROL</p><h1>Admin Settings</h1><p class="sub">Preview controls only — not production security.</p></div>
+      <div class="settings-list"><div><div><b>System status</b><small>Demo interface availability</small></div><span class="status active-status">Preview active</span></div><div><div><b>Account permissions</b><small>Admin, Master and User preview roles</small></div><span class="status">UI only</span></div><div><div><b>Audit logs</b><small>Server-side audit history required</small></div><span class="status">Not connected</span></div><div><div><b>OTP verification</b><small>SMS provider integration required</small></div><span class="status">Not connected</span></div></div>
+      <div class="notice">Changing the preview role only changes the visible interface. It does not grant or enforce real permissions. Production access control must be implemented on a secure server.</div>
+    </section>
+
+    <section class="page" id="help"><div class="page-head"><p class="eyebrow">WE'RE HERE TO HELP</p><h1>Help & Support</h1><p class="sub">Useful information for the demo project.</p></div><div class="help-card"><h2>About this version</h2><p>Cricket Pro is currently a front-end demonstration. Sample match data, demo users and virtual coins are stored only in this browser session.</p><h3>Before going live</h3><ul><li>Connect secure authentication and database policies.</li><li>Connect a licensed sports data provider for live scores.</li><li>Configure domain, hosting and environment variables.</li><li>Complete security, privacy and legal reviews.</li></ul></div></section>
+    <footer>© 2026 Cricket Pro · Sports hub demo · No real-money wagering</footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>
