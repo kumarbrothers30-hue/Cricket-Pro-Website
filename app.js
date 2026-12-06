@@ -11,3 +11,6 @@ $('#addUser').addEventListener('click',()=>{const name=$('#newUser').value.trim(
 $('#roleSelect').addEventListener('change',e=>{const role=e.target.value;$('#roleName').textContent=role;$$('.admin-only').forEach(el=>el.style.display=role==='Admin'?'flex':'none');});
 $$('[data-answer]').forEach(b=>b.addEventListener('click',()=>{$('#quizResult').textContent=b.dataset.answer==='correct'?'Correct! Great sports knowledge.':'Not quite — try again!';$('#quizResult').style.color=b.dataset.answer==='correct'?'#167447':'#a45b36';}));
 renderCoins();
+
+const bookingForm=$('#bookingForm');
+if(bookingForm){bookingForm.addEventListener('submit',e=>{e.preventDefault();const type=$('#bookingType').value;const event=$('#eventName').value;const team=$('#teamName').value.trim();const contact=$('#captainName').value.trim();$('#bookingResult').textContent=type+' preview ready for '+event+'. Team/participant: '+team+'. Contact: '+contact+'. This is only a local demo preview; no booking was sent.';bookingForm.reset();});}
