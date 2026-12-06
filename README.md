@@ -13,6 +13,7 @@ No Node.js or terminal is required to preview this static demo.
 - Admin/Master/User interface preview
 - Demo user list and virtual coins (no cash value)
 - Safe quiz leaderboard
+- Match and cricket tournament registration preview (local demo only)
 - Lawful-services payment-record placeholder
 - Admin settings and support page
 
@@ -20,4 +21,4 @@ No Node.js or terminal is required to preview this static demo.
 This is a front-end demo, not a production-ready secure website. Login/OTP, database, server-side roles, audit logs, live score provider, and hosting are not connected. Do not enter real bank, card, UPI, password or OTP details. No real-money betting, wagering, deposits, withdrawals, transfers or redemption are included.
 
 ## Deployment
-The folder can be uploaded to a GitHub repository and imported into Vercel as a static site. Configure production authentication, database security, privacy/legal review, and licensed sports data separately before public launch.
+The repository can be imported into Vercel as a static static site. The entry page is `index.html`; no build command or Node.js runtime is required. Configure production authentication, database security, privacy/legal review, and licensed sports data separately before public launch.
