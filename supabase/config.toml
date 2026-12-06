@@ -1,0 +1,7 @@
+project_id = "cricket-pro"
+
+[functions.msg91-sms-hook]
+verify_jwt = false
+
+[functions.sportmonks-scores]
+verify_jwt = false
