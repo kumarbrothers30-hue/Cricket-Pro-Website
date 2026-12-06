@@ -18,6 +18,7 @@
       <button class="nav-item active" data-page="overview">▦ <span>Overview</span></button>
       <button class="nav-item" data-page="scores">◉ <span>Live Scores</span></button>
       <button class="nav-item" data-page="sports">⚽ <span>Sports Centre</span></button>
+      <button class="nav-item" data-page="booking">▣ <span>Match & Tournament Booking</span></button>
       <button class="nav-item" data-page="users">♙ <span>User Management</span></button>
       <button class="nav-item" data-page="wallet">◈ <span>Demo Wallet</span></button>
       <button class="nav-item" data-page="leaderboard">♛ <span>Leaderboard</span></button>
@@ -56,6 +57,19 @@
 
     <section class="page" id="sports"><div class="page-head"><p class="eyebrow">EXPLORE</p><h1>Sports Centre</h1><p class="sub">News, schedules and stats can be connected here.</p></div>
       <div class="sports-grid"><article class="sport-tile"><span>🏏</span><h2>Cricket</h2><p>Fixtures, scorecards, teams and player statistics.</p><small>Sample content</small></article><article class="sport-tile"><span>⚽</span><h2>Football</h2><p>Match schedules, results, tables and player stats.</p><small>Sample content</small></article><article class="sport-tile"><span>🏸</span><h2>Other Sports</h2><p>Expand the hub with more sports and competitions.</p><small>Coming soon</small></article></div>
+    </section>
+
+
+    <section class="page" id="booking">
+      <div class="page-head"><p class="eyebrow">PARTICIPATE</p><h1>Match & Tournament Booking</h1><p class="sub">Preview registration for cricket matches and tournaments.</p></div>
+      <div class="notice">Demo only: this form does not reserve a real slot, send an OTP, collect payment or submit data to a server.</div>
+      <div class="booking-panel"><form id="bookingForm">
+        <label for="bookingType">Registration type</label><select id="bookingType" required><option value="Cricket match">Cricket match</option><option value="Cricket tournament">Cricket tournament</option></select>
+        <label for="eventName">Select event</label><select id="eventName" required><option>Weekend T20 Friendly (Demo)</option><option>City Cricket Cup (Demo Tournament)</option><option>Junior Cricket League (Demo Tournament)</option></select>
+        <label for="teamName">Team / participant name</label><input id="teamName" maxlength="60" placeholder="Enter team or participant name" required>
+        <label for="captainName">Contact person</label><input id="captainName" maxlength="60" placeholder="Enter contact person name" required>
+        <button class="primary-btn" type="submit">Preview registration</button>
+      </form><p id="bookingResult" class="muted" aria-live="polite">No registration preview submitted yet.</p></div>
     </section>
 
     <section class="page" id="users"><div class="page-head"><p class="eyebrow">CONTROL CENTRE</p><h1>User Management</h1><p class="sub">Sample accounts for interface preview.</p></div>
