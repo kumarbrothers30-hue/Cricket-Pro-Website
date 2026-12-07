@@ -1,6 +1,6 @@
-// Public Supabase project settings. The publishable/anon key is safe for browser use
-// when Row Level Security is enabled on every exposed table. NEVER put service_role here.
+// Public Supabase project settings. The publishable key is intended for browser use.
+// Keep Row Level Security enabled on all exposed tables. NEVER put service_role here.
 window.CRICKET_PRO_SUPABASE = {
   url: 'https://awtlytovpgoczexpajrp.supabase.co',
-  publishableKey: 'PASTE_SUPABASE_PUBLISHABLE_KEY_HERE'
+  publishableKey: 'sb_publishable_rmBl_TYLYVHnAS4dz1N62Q_eoAnzei_'
 };
