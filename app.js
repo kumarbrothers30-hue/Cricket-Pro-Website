@@ -79,7 +79,7 @@ $$('[data-answer]').forEach((button) => button.addEventListener('click', () => {
 const bookingType = $('#bookingType');
 const eventName = $('#eventName');
 const bookingEvents = {
-  'Cricket match': ['Weekend T20 Friendly (Demo)', 'Sunday  friendly match (Demo)'],
+  'Cricket match': ['Weekend T20 Friendly (Demo)', 'Sunday Friendly Match (Demo)'],
   'Cricket tournament': ['City Cricket Cup (Demo Tournament)', 'Junior Cricket League (Demo Tournament)']
 };
 
